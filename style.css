@@ -1,0 +1,123 @@
+* {
+    font-family: "Poppins" sans-serif;
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+
+}
+
+header {
+        margin: 0px 0 0 32px;
+        height: 79px;
+}
+
+.link-header {
+            font-size: 14px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: normal;
+            letter-spacing: 0.875px;
+            margin-right: 32px;
+            color: #17233D;
+            cursor: pointer;
+            }
+
+.link-button {
+                width: 124px;
+                height: 51px;
+                border-radius: 6px;
+                border: 1px solid #4CB538;
+                background: #6FBF44;
+                color: #FFF;
+                font-size: 16px;
+                font-style: normal;
+                font-weight: 500;
+                line-height: normal;
+                letter-spacing: 1px;
+                cursor: pointer;
+}
+
+.logo-image {
+            margin: 163px 0 0 121px;
+            width: 595.178px;
+            height: 500.005px;
+            display: inline-block;
+}
+header {
+    display: inline-block;
+    margin: 47px 0 0 42px;
+    border: 10px;
+}
+section {
+    display: inline-block;
+    margin: 0 0 0 84.82px;
+    } 
+
+h1 {
+    color: #161A49;
+    font-size: 62px;
+    font-weight: 700;
+    line-height: 82px;
+    letter-spacing: 0.596px;
+    width: 582px;
+}
+
+p {
+    color: #4B505A;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 33px;
+    letter-spacing: 0.5px;
+    width: 493px;
+    margin-top: 47px;
+}
+
+.link-lurn-more {
+        color: #6FBF44;
+        font-size: 18px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: normal;
+        letter-spacing: 1px;
+        margin-top: 86px;
+        background: none;
+        border: none;
+        margin-top: 55px;
+        cursor: pointer;
+}
+
+@media screen and (max-width:900px) {
+
+    .link-header {
+        display: none;
+    }
+
+    .link-button {
+        margin-left:  600px;
+    }
+    
+    h1 {
+        margin: 20px;
+        padding: 20px;
+        text-align: center;
+    }
+
+    p {
+        margin: auto;
+        padding: auto;
+        font-size: 18px;
+        text-align: center;
+
+    }
+
+    .link-lurn-more {
+        margin-left: 258px;
+    }
+
+    }
+
+    .logo-image {
+        position: fixed;
+        top: 500px
+     
+    }
